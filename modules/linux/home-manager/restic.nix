@@ -12,7 +12,7 @@
       "/home/crony/.var/app/app.zen_browser.zen/.zen"
       "/home/crony/.thunderbird"
       "/home/crony/.ssh"
-      "/home/crony/docs/sync"
+      "/home/crony/doc/sync"
       # "/home/crony/docs/wireguard-keys"
       "/home/crony/pic"
       "/home/crony/org"
